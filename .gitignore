@@ -1,0 +1,22 @@
+# 忽略所有模型权重和大型文件
+*.safetensors
+*.bin
+*.pt
+*.pth
+*.gguf
+*.ckpt
+
+# 忽略数据集
+*.json
+*.jsonl
+*.csv
+
+# 忽略训练输出和日志文件夹
+outputs-*/
+checkpoint-*/
+logs/
+runs/
+
+# 忽略 Python 缓存
+__pycache__/
+*.pyc
